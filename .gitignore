@@ -1,0 +1,6 @@
+# Ignore build and IDE folders
+bin/
+obj/
+.vscode/
+__pycache__/
+*.pyc
